@@ -1,3 +1,21 @@
+-regex pattern：用正则表达式匹配文件名。
+ 
+-iregex：regex的忽略大小写版本。 
+
+-empty：文件为空而且是一个普通文件或者目录。 
+
+-size n[cwbkMG]：指定文件长度查找文件。单位选择位： 
+1. c：字节单位。 
+1. b：块为单位，块大小为512字节，这个是默认单位。 
+1. w：以words为单位，words表示两个字节。 
+1. k：以1024字节为单位。 
+1. M：以1048576字节为单位。 
+1. G：以1073741824字节温单位
+
+-mtime :查找文件的时间
+
+![mtime](https://shuaihui-1256676747.cos.ap-chengdu.myqcloud.com/mtime.JPG)
+
 # Find练习题
 1.查找 /tmp 目录下名字为 aming开头的所有文件。
 > find /tmp -name "aming*"  注意这里并不能使用 ^aming
