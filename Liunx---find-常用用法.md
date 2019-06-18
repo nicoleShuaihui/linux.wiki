@@ -178,9 +178,11 @@ NOTE: -path ".." ，表示 path 路径里面包含指定的字符。
 
 > alias rm5g="find / -type f -name *.tar -size +5G -exec rm -i {} \;"
 
-** 利用find命令来删除
+## 利用find命令来删除
 
-find ./* -inum 1049741 -delete
-//在当前目录下查找指定inode的文件，然后将其删除
+> find ./* -inum 1049741 -delete
+
+_//在当前目录下查找指定inode的文件，然后将其删除_
+
 inode的理解
 每个存储设备（例如硬盘）或存储设备的分区被格式化为文件系统后，应该有两部份，一部份是inode，另一部份是Block，Block是用来存储数据用的。而inode呢，就是用来存储这些数据的信息，这些信息包括文件大小、属主、归属的用户组、读写权限等。inode为每个文件进行信息索引，所以就有了inode的数值
