@@ -27,3 +27,10 @@ cd /data/tdsql_run/4007/mysqlagent/bin;./restartreport.sh ../conf/mysqlagent_400
 ```
 ### TDSQL怎么更改大小写敏感
 show global variables like '%lower_case%';
+
+### kaleido 重启pod 查看进度
+查看pod重启的进度：
+```
+cd /data/tce-gaiastack-transfer/ocloud/passage/src/script
+python passage_agent.py --type queryReloadProgress --componentId ocloud-tcenter-yunapi3-hp-api-zk-sync
+```
