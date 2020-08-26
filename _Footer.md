@@ -1,3 +1,10 @@
+### 常用的tcpdump命令
+`tcpdump -i any host 172.23.54.27 -nn -s0 -X`
+
+`tcpdump -i any -nn -s0 -A 'dst port 80`
+
+`tcpdump -i eth1  host 224.0.0.5 -vvv -nnn`
+
 ### 子网划分
 
 跨az容灾的tsv vip和tvs vip录入是以/27网段录入的，172.23.3.0/24 子网的数量有哪些？
