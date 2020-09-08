@@ -1,6 +1,9 @@
 openssl：一个开源的组织、一个开源的软件代码库和密码库工具，囊括了主要的密码算法；
+
 非对称加密：一个公钥、一个私钥，公钥加密的文件可以用私钥解密，反之也可以；RSA就是一种常见的非对称加密算法；
+
 RSA的公钥和密钥对：openssl rsa -pubout -in rsa_private.key  -out rsa_pub.key
+
 https://blog.csdn.net/weiyuanke/article/details/87256937?utm_medium=distribute.pc_relevant.none-task-blog-BlogCommendFromMachineLearnPai2-1.channel_param&depth_1-utm_source=distribute.pc_relevant.none-task-blog-BlogCommendFromMachineLearnPai2-1.channel_param
 
 申请文件server.key,client.key,client.csr，ca.key,ca.csr
