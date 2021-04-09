@@ -1,3 +1,8 @@
+一些容易忘记错的东西：
+iptables -t nat -L -n iptables -t nat -L -n 查看所有配置的nat规则
+set global slow_query_log=ON;mysql数据设置开启慢查询
+mysql --all-databases备份
+md里面使用红色字体：<b style='color:red'> 如果选择root用户安装，则以下目录`/home/tsf`/改为`/opt/ `</b>
 # 网络学习
 ### 常用的tcpdump命令
 ```
