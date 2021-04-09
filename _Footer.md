@@ -9,6 +9,7 @@ mysql --all-databases备份
 md里面使用红色字体：<b style='color:red'> 如果选择root用户安装，则以下目录`/home/tsf`/改为`/opt/ `</b>
 
 Linux括号的用法：
+```
 config.txt
 
 barad=172.16.32.15
@@ -25,6 +26,7 @@ ctsdbList=${ctsdb// /,}
 *************
 172.16.32.9,172.16.32.10,172.16.32.15
 
+```
 # 网络学习
 ### 常用的tcpdump命令
 ```
