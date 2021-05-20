@@ -1,3 +1,10 @@
+碰见的一些简单容易忘记的东西：
+```
+tar cvf etcbak.tar etc/  打包一个tar
+tar xvf etcbak.tar       解开一个tar
+tar cvzf etcbak.tar.gz etc/ 打包压缩一个 tar,这里我的一个错误的地方是用了tar -cvzf tar.gz 目录，造成了tar的名字是z
+tar zxvf etcbak.tar.gz  解压一个tar
+```
 一些容易忘记错的东西：
 
 iptables -t nat -L -n iptables -t nat -L -n 查看所有配置的nat规则
