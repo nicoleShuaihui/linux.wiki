@@ -1,4 +1,5 @@
-碰见的一些简单容易忘记的东西：
+查看某一个路径下的某些文件：
+碰见的一些简单容易忘记的东西：ll */*tcs*
 ```
 tar cvf etcbak.tar etc/  打包一个tar
 tar xvf etcbak.tar       解开一个tar
